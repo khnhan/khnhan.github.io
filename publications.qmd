@@ -15,8 +15,8 @@ css: custom.css
 
 ## Accepted Publications 
 
-Li, M.\*, **Han, K.**\*, & Ma, Y. From Matrix Inversion to Constraints: Provably Tighter Confidence Regions for Importance Weights in Label Shift.
-*Accepted at Neural Information Processing Systems (NeurIPS) 2026.* 
+Li, M.\*, **Han, K.**\*, & Ma, Y. (2026). From Matrix Inversion to Constraints: Provably Tighter Confidence Regions for Importance Weights in Label Shift.
+*Accepted at Neural Information Processing Systems 2026.* 
 \[[arXiv](https://arxiv.org/abs/2609.14802)\]
 
 ## Under Review
@@ -25,11 +25,11 @@ Li, M.\*, **Han, K.**\*, & Ma, Y. From Matrix Inversion to Constraints: Provably
 Estimator for Trials Targeting Early Huntington Disease under Outcome-Dependent
 Censoring. \[[arXiv](https://arxiv.org/abs/2607.18501)\]
 
-**Han, K.**, Ma, Y., Marder, K., & Garcia, T. (2026). Semiparametric Prediction
-with Efficient Interval Length under a Right-Censored Covariate.
+**Han, K.**, Ma, Y., Marder, K., & Garcia, T. (2026). PRESCCO: Efficient Prediction Intervals under a Right-Censored Covariate.
 \[[arXiv](https://arxiv.org/abs/2607.26982)\]
 
 
+**Han, K.**\*, Li, M.\*, & Ma, Y. (2026+).  Quantile Optimization for Honest Conformal Prediction under Label Shift.
 
 
 
@@ -40,7 +40,6 @@ with Efficient Interval Length under a Right-Censored Covariate.
 **Han, K.**, Ma, Y., Marder, K., & Garcia, T. Nonparametric
 Monotonicity-Preserving Quantile Regression under a Right-Censored Covariate.
 
-**Han, K.**\*, Li, M.\*, & Ma, Y.   Quantile Optimization for Honest Conformal Prediction under Label Shift.
 
 **Han, K.**, & McCartan, C. Prediction Sequence: Anytime-Valid Regression-Based
 Sequence of Prediction Intervals.
